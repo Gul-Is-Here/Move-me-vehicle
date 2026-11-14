@@ -1,0 +1,34 @@
+APP NAME (max 30)
+Park Vehicle
+
+SHORT DESCRIPTION (max 80)
+Scan a car's QR sticker to message its owner. Your phone number stays private.
+
+FULL DESCRIPTION (max 4000)
+Blocked in by a parked car? Leaving notes on windshields and asking around for the owner wastes everyone's time. Park Vehicle fixes that with a simple QR sticker.
+
+Put a Park Vehicle sticker on your windshield. When your car is in someone's way, they scan it with their phone camera and message you instantly. You get a notification, reply, move your car, and mark it resolved. Neither of you ever sees the other's phone number.
+
+HOW IT WORKS
+1. Add your vehicle: scan your registration (RC) card and the details fill in automatically, or type them yourself.
+2. Get your QR code: every vehicle gets its own code. Share it or show it to a parking attendant.
+3. Order stickers: choose how many you need and we deliver them to your door.
+4. Get messages: anyone who scans your sticker can reach you, with or without the app.
+
+WHY PEOPLE USE PARK VEHICLE
+• Private by design: owners and scanners chat through Park Vehicle and never see each other's phone numbers.
+• No app needed to reach you: scanning the sticker with any phone camera opens a web page where anyone can message you.
+• Instant notifications: know the moment someone needs you to move, even with the app closed.
+• More than text: send voice notes, photos and short videos, handy for showing exactly where a car is parked.
+• One inbox: see every conversation about your cars, plus chats you started by scanning other cars. Search, filter and mark them read.
+• Resolve and move on: mark a conversation resolved once the car has moved.
+• Stickers to your door: order weather-friendly QR stickers for each vehicle and pay with EasyPaisa, JazzCash or bank transfer. Track every order from payment check to delivery.
+• Safer for everyone: contact through stickers is recorded in a safety log, so a sticker can't be used to harass an owner anonymously.
+• Light and dark themes: choose Light, Dark, or follow your phone's setting.
+
+YOUR ACCOUNT, YOUR CONTROL
+Sign up with your mobile number and a one-time SMS code. You can change how you are reached at any time, and delete your account and its data from inside the app.
+
+Park Vehicle is made for drivers in Pakistan: residents, offices, apartment buildings, markets and anywhere parking gets tight.
+
+Scan. Message. Move on.
